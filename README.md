@@ -15,6 +15,23 @@ try (var coffer = Coffer.open("myapp")) {
 }
 ```
 
+## Install
+
+Coffer needs Java 26 and is a single module, `com.github.auties00.coffer`, with no dependencies. It is on Maven
+Central:
+
+Maven:
+
+```xml
+<dependency>
+    <groupId>com.github.auties00</groupId>
+    <artifactId>coffer</artifactId>
+    <version>1.0.0</version>
+</dependency>
+```
+
+Gradle: `implementation("com.github.auties00:coffer:1.0.0")`.
+
 ## Secrets in memory
 
 A coffer hands out a `Secret`, which keeps its bytes outside the Java heap, where the garbage collector never moves
